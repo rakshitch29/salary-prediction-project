@@ -1,0 +1,295 @@
+Job Title,Company Name,Location,Sector,min_salary,max_salary,age,education,experience
+Data Scientist,"Quick Base
+4.4","Cambridge, MA",Information Technology,77,124,21,Masters,4
+Marketing Data Analyst,"San Manuel Casino
+3.6","Highland, CA","Arts, Entertainment & Recreation",35,62,34,Masters,12
+Senior Scientist (Neuroscience),"Sunovion
+3.5","Marlborough, MA",Biotech & Pharmaceuticals,109,200,10,PhD,0
+Senior LiDAR Data Scientist,"Luminar Technologies
+3.9","Orlando, FL",Information Technology,93,151,8,Masters,12
+Lead Big Data Engineer,"Glassdoor
+4.0","San Francisco, CA",Information Technology,121,203,13,Bachelors,1
+Software Engineer (Data Scientist/Software Engineer) - SISW - MG,"Mentor Graphics
+4.1","Fremont, CA",Information Technology,72,142,39,Bachelors,9
+Customer Data Scientist/Sales Engineer (Bay,"h2o.ai
+4.3","Mountain View, CA",Information Technology,79,222,9,PhD,3
+Foundational Community Supports Data Analyst,"DESC
+3.4","Seattle, WA",Non-Profit,32,57,41,PhD,15
+Data Analyst,"Success Academy Charter Schools
+3.1","New York, NY",Education,42,77,14,Masters,12
+Data Modeler - Data Solutions Engineer,"Liberty Mutual Insurance
+3.3","Indianapolis, IN",Insurance,37,66,108,Bachelors,12
+Director Data Science,"TRANZACT
+3.6","Fort Lee, NJ",Business Services,124,199,31,PhD,8
+Information Security Data Analyst,"Motorola Solutions
+3.7","Chicago, IL",Information Technology,42,80,92,PhD,19
+Senior Data Engineer,"Eventbrite
+4.4","Nashville, TN",Information Technology,72,133,14,Bachelors,3
+"Senior Scientist, Cell Pharmacology/Assay Development",Kronos Bio,"Cambridge, MA",-1,110,130,-1,PhD,3
+MongoDB Data Engineer II,"BlueCross BlueShield of Tennessee
+3.8","Chattanooga, TN",Insurance,77,136,75,Bachelors,8
+Senior Insurance Data Scientist,"TransUnion
+3.9","Chicago, IL",Finance,107,173,52,PhD,9
+Jr. Business Data Analyst,"webfx.com
+4.7","Harrisburg, PA",Business Services,37,76,23,Bachelors,1
+Senior Data Analyst,"National Student Clearinghouse
+2.9","Herndon, VA",Education,43,80,27,PhD,15
+Data Scientist,"Rapid Response Monitoring
+4.7","Syracuse, NY",Business Services,61,110,28,Bachelors,13
+Data Engineer,"Lancer Insurance
+3.5","Long Beach, NY",Insurance,74,138,35,PhD,18
+Product Manager/Data Evangelist,"Numeric, LLC
+3.2","Phila, PA",Business Services,50,98,-1,PhD,18
+"Associate Director, Platform and DevOps- Data Engineering and Aritifical Intelligence","Takeda Pharmaceuticals
+3.7","Cambridge, MA",Biotech & Pharmaceuticals,113,196,239,Masters,16
+Senior Data Scientist,"Autodesk
+4.0","San Francisco, CA",Information Technology,116,185,38,PhD,11
+Data Scientist,ALIN,"New York, NY",-1,81,140,-1,PhD,8
+"Senior Engineer, Data Management Engineering","Western Digital
+3.5","Milpitas, CA",Information Technology,68,129,50,Bachelors,14
+Data Engineer,"SpringML
+4.4","Herndon, VA",Information Technology,75,143,5,Bachelors,13
+Senior Data Analyst,"KnowBe4
+4.8","Clearwater, FL",Business Services,44,78,10,Bachelors,4
+PL Actuarial-Lead Data Scientist,"The Hanover Insurance Group
+3.7","Worcester, MA",Insurance,114,179,168,Masters,3
+Data Scientist,"Systems & Technology Research
+4.7","Arlington, VA",Aerospace & Defense,80,134,10,PhD,16
+Data Scientist,"Remedy BPCI Partners, LLC.
+3.4","New York, NY",Health Care,69,121,9,PhD,3
+Research Scientist,"GNS Healthcare
+1.9","Cambridge, MA",Biotech & Pharmaceuticals,57,118,20,Masters,18
+R&D Specialist/ Food Scientist,"Teasdale Latin Foods
+2.4","Hoopeston, IL",Manufacturing,39,66,-1,Bachelors,13
+Senior Data & Machine Learning Scientist,"Tempus Labs
+3.0","Chicago, IL",Biotech & Pharmaceuticals,100,166,5,PhD,20
+Data Scientist,"1-800-FLOWERS.COM, Inc.
+2.8","Carle Place, NY",Business Services,55,98,44,Masters,0
+Data Scientist,"Peraton
+3.3","Chantilly, VA",Aerospace & Defense,83,137,3,PhD,18
+Data Scientist,"Oversight Systems
+4.7","Atlanta, GA",Information Technology,60,99,17,PhD,16
+IT - Data Engineer II,"Arbella Insurance
+3.4","Quincy, MA",Insurance,61,119,32,PhD,12
+Machine Learning Research Scientist,"Software Engineering Institute
+2.6","Pittsburgh, PA",Education,81,159,36,Bachelors,18
+Consultant - Analytics Consulting,"Infosys
+3.0","Hartford, CT",Information Technology,54,71,39,Masters,10
+Data Scientist,"Juniper Networks
+3.8","Sunnyvale, CA",Telecommunications,93,149,24,PhD,15
+"Director II, Data Science - GRS Predictive Analytics","Liberty Mutual Insurance
+3.3","Chicago, IL",Insurance,150,239,108,Bachelors,20
+Sr. Data Engineer,"Moser Consulting
+4.5","Indianapolis, IN",Business Services,87,158,24,Bachelors,10
+Sr. Scientist Method Development,"Q2 Solutions
+2.9","Marietta, GA",Biotech & Pharmaceuticals,50,110,5,Bachelors,0
+Senior Scientist - Toxicologist - Product Integrity (Stewardship),"Reynolds American
+3.1","Winston-Salem, NC",Manufacturing,47,101,145,Masters,19
+"Sr. Data Scientist - Analytics, Personalized Healthcare (PHC)","Genentech
+3.9","South San Francisco, CA",Biotech & Pharmaceuticals,131,207,44,PhD,17
+Data Scientist - Systems Engineering,"MITRE
+3.2","Bedford, MA",Government,50,89,62,Masters,7
+Senior Data Scientist - R&D Oncology,"AstraZeneca
+3.9","New York, NY",Biotech & Pharmaceuticals,102,172,107,PhD,10
+Data Scientist,"Wish
+3.5","San Jose, CA",Retail,126,201,9,PhD,6
+Senior Data Scientist,"Maven Wave Partners
+4.4","Chicago, IL",Business Services,97,160,12,PhD,0
+Data Scientist,"Berg Health
+2.8","Framingham, MA",Biotech & Pharmaceuticals,88,148,14,PhD,11
+Data Scientist II,"L.A. Care Health Plan
+3.0","Los Angeles, CA",Health Care,91,148,23,Masters,17
+Product Engineer – Spatial Data Science and Statistical Analysis,"Esri
+3.5","Redlands, CA",Information Technology,52,85,51,PhD,2
+"Scientist, Molecular/Cellular Biologist","Audentes Therapeutics
+2.9","South San Francisco, CA",Biotech & Pharmaceuticals,49,97,8,Bachelors,10
+Data Scientist,"The Buffalo Group
+3.9","Fort Belvoir, VA",Information Technology,74,124,10,PhD,9
+Product Engineer – Data Science,"Esri
+3.5","Arlington, VA",Information Technology,63,101,51,Masters,20
+Data Scientist,"Northrop Grumman
+3.7","San Diego, CA",Aerospace & Defense,80,139,81,PhD,14
+Sr. Scientist Method Development,"Q2 Solutions
+2.9","Marietta, GA",Biotech & Pharmaceuticals,50,110,5,Bachelors,15
+Data Analyst Senior,"AmeriHealth Caritas
+3.0","Philadelphia, PA",Insurance,48,85,37,PhD,1
+"Director II, Data Science - GRM Actuarial","Liberty Mutual Insurance
+3.3","Chicago, IL",Insurance,202,306,108,Bachelors,5
+Senior Formulations Scientist II,"Exelixis
+3.0","Alameda, CA",Biotech & Pharmaceuticals,71,129,26,PhD,9
+Machine Learning Engineer,"Information Builders
+3.2","New York, NY",Information Technology,91,159,45,PhD,9
+"Scientist 2, QC Viral Vector","BioMarin Pharmaceutical
+3.8","Novato, CA",Biotech & Pharmaceuticals,113,223,23,Masters,13
+Staff Data Engineer,"Samsung Research America
+3.7","Mountain View, CA",Information Technology,126,228,32,Bachelors,14
+Senior Data Scientist,"Sartorius
+3.5","Arvada, CO",Biotech & Pharmaceuticals,102,165,150,PhD,14
+"Data Scientist (Actuary, FSA or ASA)","Legal & General America
+3.8","Frederick, MD",Insurance,81,133,39,Masters,12
+Sr. Data Engineer,"Echo Global Logistics
+3.4","Chicago, IL",Transportation & Logistics,75,140,15,Bachelors,12
+Data Scientist,"1904labs
+4.7","Saint Louis, MO",Information Technology,111,176,4,Bachelors,20
+Senior Data Scientist,"MathWorks
+4.4","Natick, MA",Information Technology,108,171,36,Bachelors,0
+Data Scientist,"Change Healthcare
+2.7","Emeryville, CA",Information Technology,118,188,13,Masters,0
+BI & Platform Analytics Manager,"Church & Dwight
+3.4","Ewing, NJ",Manufacturing,85,134,174,Masters,15
+"Sr. Data Scientist - Analytics, Personalized Healthcare (PHC)","Genentech
+3.9","South San Francisco, CA",Biotech & Pharmaceuticals,131,207,44,Bachelors,2
+Senior Data Scientist,"MathWorks
+4.4","Natick, MA",Information Technology,108,171,36,Bachelors,3
+Scientist,"EAG Laboratories
+2.7","Maryland Heights, MO",Business Services,50,102,42,PhD,15
+Senior Research Statistician- Data Scientist,"Acuity Insurance
+4.8","Sheboygan, WI",Insurance,76,125,95,PhD,15
+ENVIRONMENTAL ENGINEER/SCIENTIST,"Mcphail Associates
+3.3","Cambridge, MA","Construction, Repair & Maintenance",25,28,44,Masters,6
+"Data Scientist (Actuary, FSA or ASA)","Legal & General America
+3.8","Frederick, MD",Insurance,81,133,39,Masters,11
+Data Scientist in Artificial Intelligence Early Career,"Pacific Northwest National Laboratory
+3.8","Richland, WA","Oil, Gas, Energy & Utilities",49,85,55,Bachelors,3
+Associate Machine Learning Engineer / Data Scientist May 2020 Undergrad,"Fareportal
+3.8","New York, NY",Travel & Tourism,53,96,18,Bachelors,9
+Data Scientist,"BWX Technologies
+3.5","Oak Ridge, TN",Aerospace & Defense,70,122,170,Masters,13
+College Hire - Data Scientist - Open to December 2019 Graduates,"Caterpillar
+3.7","Peoria, IL",Manufacturing,63,99,95,PhD,0
+Senior Data Engineer,"Praetorian
+4.7","Austin, TX",Business Services,97,180,10,Masters,14
+Data Engineer,"Alignment Healthcare
+3.5","Orange, CA",Health Care,65,124,7,PhD,4
+Data Scientist Manager,"Capgemini
+3.8","New York, NY",Information Technology,110,184,53,Bachelors,20
+Data Scientist,"Demandbase
+4.5","San Francisco, CA",Information Technology,121,193,14,PhD,4
+Data Scientist,"Brillient
+3.7","Silver Spring, MD",Information Technology,64,108,14,Masters,8
+"Scientist/Senior Scientist, Autoimmune","Rubius Therapeutics
+4.4","Cambridge, MA",Biotech & Pharmaceuticals,90,179,7,Bachelors,15
+Data Scientist,"SMC 3
+4.3","Louisville, KY",Transportation & Logistics,63,105,85,PhD,19
+Medical Lab Scientist,"Tower Health
+3.6","West Reading, PA",Health Care,17,24,3,Masters,9
+"Sr Scientist, Immuno-Oncology - Oncology","GSK
+3.9","Cambridge, MA",Biotech & Pharmaceuticals,58,111,190,PhD,15
+CONSULTANT– DATA ANALYTICS GROUP,"Opinion Dynamics
+4.2","San Diego, CA",Business Services,37,68,33,Masters,9
+Data Scientist,"Citi
+3.6","Jersey City, NJ",Finance,94,139,208,Masters,10
+Senior Scientist - Neuroscience,"Sunovion
+3.5","Marlborough, MA",Biotech & Pharmaceuticals,100,190,10,Masters,15
+Staff Scientist-Downstream Process Development,"Advanced BioScience Laboratories
+2.7","Rockville, MD",Biotech & Pharmaceuticals,49,113,59,Bachelors,0
+Marketing Data Analyst,"San Manuel Casino
+3.6","Highland, CA","Arts, Entertainment & Recreation",35,62,34,Masters,15
+Staff Data Scientist - Technology,"Walmart
+3.2","Plano, TX",Retail,106,172,58,Bachelors,13
+Jr. Data Scientist,"MITRE
+3.2","McLean, VA",Government,81,132,62,PhD,1
+Data Scientist,"KnowBe4
+4.8","Clearwater, FL",Business Services,80,90,10,PhD,17
+Food Scientist - Developer,"Palermo's Pizza
+3.3","Milwaukee, WI",Manufacturing,40,68,56,Bachelors,16
+"Scientist, Immuno-Oncology","GSK
+3.9","Cambridge, MA",Biotech & Pharmaceuticals,62,119,190,PhD,1
+Data Scientist,"PNNL
+3.8","Richland, WA","Oil, Gas, Energy & Utilities",56,97,55,Bachelors,12
+Data Engineer,"SPINS, LLC
+3.5","Chicago, IL",Business Services,65,126,25,Bachelors,12
+Data Engineer,"NCSOFT
+3.1","Aliso Viejo, CA",Media,79,147,23,Masters,18
+Senior Data Analyst,"Life360
+3.9","San Francisco, CA",Information Technology,99,178,12,Bachelors,9
+"Scientist, Bacteriology","Cerus Corporation
+2.1","Concord, CA",Biotech & Pharmaceuticals,74,149,-1,Bachelors,15
+RESEARCH COMPUTER SCIENTIST - RESEARCH ENGINEER - SR. COMPUTER SCIENTIST - SOFTWARE DEVELOPMENT,"Southwest Research Institute
+3.9","San Antonio, TX",Business Services,52,91,73,PhD,17
+Senior Research Scientist-Machine Learning,"Software Engineering Institute
+2.6","Pittsburgh, PA",Education,81,167,36,Bachelors,5
+Research Scientist / Principal Research Scientist - Multiphysical Systems,"Mitsubishi Electric Research Labs
+4.6","Cambridge, MA",Business Services,115,220,29,Bachelors,3
+IT - Data Engineer II,"Arbella Insurance
+3.4","Quincy, MA",Insurance,61,119,32,Masters,6
+RESEARCH SCIENTIST - BIOLOGICAL SAFETY,"Southwest Research Institute
+3.9","San Antonio, TX",Business Services,38,82,73,PhD,1
+Principal Machine Learning Scientist,"Sage Intacct
+4.7","San Francisco, CA",Information Technology,176,289,21,Masters,7
+Salesforce Analytics Consultant,"Emtec, Inc.
+3.9","Chicago, IL",Information Technology,52,81,25,Bachelors,10
+Senior Data Engineer,"Equian LLC
+3.2","Franklin, TN",Health Care,76,142,16,Masters,0
+Data Engineer,"Excella Consulting
+4.0","Arlington, VA",Business Services,60,114,18,Masters,12
+Data Scientist,"Pactera
+4.4","San Jose, CA",Information Technology,86,141,25,Masters,17
+Associate Environmental Scientist - Wildlife Biologist,"QK
+4.7","Clovis, CA",Business Services,38,64,48,Masters,20
+Machine Learning Engineer,"Mteq
+4.0","Fort Belvoir, VA",Aerospace & Defense,62,112,66,PhD,9
+Food Scientist - Developer,"Palermo's Pizza
+3.3","Milwaukee, WI",Manufacturing,40,68,56,PhD,16
+Survey Data Analyst,"SullivanCotter
+4.2","Minneapolis, MN",Business Services,55,97,28,PhD,4
+Data Scientist,"Amrock
+3.6","Detroit, MI",Real Estate,72,120,23,Masters,11
+Staff Scientist-Downstream Process Development,"Advanced BioScience Laboratories
+2.7","Rockville, MD",Biotech & Pharmaceuticals,49,113,59,Masters,9
+Digital Marketing & ECommerce Data Analyst,"Vionic Group
+3.6","San Rafael, CA",Retail,31,72,14,Bachelors,12
+"Principal Scientist, Hematology","Rochester Regional Health
+3.3","Rochester, NY",Health Care,54,115,6,PhD,7
+Product Engineer – Data Science,"Esri
+3.5","Arlington, VA",Information Technology,63,101,51,Masters,17
+SQL Data Engineer,"Pro-Sphere Tek
+3.4","Austin, TX",Business Services,67,119,14,PhD,10
+"Associate Scientist, LC/MS Biologics","Q2 Solutions
+2.9","Ithaca, NY",Biotech & Pharmaceuticals,44,96,5,PhD,10
+Principal Data Scientist with over 10 years experience,CA-One Tech Cloud,"San Francisco, CA",Information Technology,200,250,3,Bachelors,13
+Data Scientist,"Sartorius
+3.5","Albuquerque, NM",Biotech & Pharmaceuticals,56,95,150,PhD,13
+Clinical Data Scientist,"Pfizer
+4.0","Groton, CT",Biotech & Pharmaceuticals,63,105,171,Bachelors,0
+Data Scientist,"ExecOnline
+4.2","New York, NY",Education,56,95,8,Masters,1
+Staff Machine Learning Engineer,"Tapjoy
+3.9","San Francisco, CA",Information Technology,138,224,13,PhD,7
+Data Engineer,"NCSOFT
+3.1","Aliso Viejo, CA",Media,79,147,23,PhD,18
+"Principal Research Scientist/Team Lead, Medicinal Chemistry - Oncology",Kronos Bio,"Cambridge, MA",-1,120,145,-1,PhD,18
+Medical Technologist / Clinical Laboratory Scientist,"Veterans Affairs, Veterans Health Administration
+3.4","New Orleans, LA",Government,15,25,90,Masters,17
+"Associate Director/Director, Safety Scientist","Acceleron Pharma
+4.4","Cambridge, MA",Biotech & Pharmaceuticals,102,178,17,PhD,15
+Senior Data Scientist,"The David J. Joseph Company
+4.4","Cincinnati, OH",Mining & Metals,82,132,135,PhD,16
+Excel / VBA / SQL Data Analyst,"Associated Electric Cooperative
+4.1","Springfield, MO","Oil, Gas, Energy & Utilities",44,78,59,PhD,2
+Digital Health Data Scientist,"Pfizer
+4.0","Cambridge, MA",Biotech & Pharmaceuticals,63,110,171,Bachelors,6
+Data Scientist,"Samba TV
+3.3","San Francisco, CA",Business Services,127,202,12,Bachelors,6
+Managing Data Scientist/ML Engineer,"PA Consulting
+3.4","Boston, MA",Business Services,81,134,77,Bachelors,4
+Senior Data Scientist,"Entefy
+4.4","Palo Alto, CA",Information Technology,89,144,8,Masters,4
+Junior Data Analyst,"The HSC Health Care System
+3.3","Washington, DC",Health Care,37,63,137,Masters,11
+E-Commerce Data Analyst,"iSeatz
+3.5","New Orleans, LA",Information Technology,34,62,21,Bachelors,15
+Analytics Manager - Data Mart,"Central California Alliance for Health
+3.5","Scotts Valley, CA",Health Care,42,86,24,Bachelors,7
+Staff BI and Data Engineer,"Affinity Solutions
+2.9","San Jose, CA",Business Services,80,148,22,Masters,16
+R&D Data Analysis Scientist,"HP Inc.
+4.0","Vancouver, WA",Information Technology,65,130,81,Masters,3
+Pricipal Scientist Molecular and cellular biologist,"Takeda Pharmaceuticals
+3.7","Boston, MA",Biotech & Pharmaceuticals,52,101,239,PhD,14
+Data Scientist,"First Command Financial Services, Inc.
+3.2","Fort Worth, TX",Finance,64,106,62,Masters,9
+Senior Data Scientist,"Equity Residential
+4.3","Chicago, IL",Real Estate,110,150,27,Bachelors,18
+Analytics Consultant,"SpringML
+4.4","Indianapolis, IN",Information Technology,52,81,5,Masters,9
